@@ -1,0 +1,13 @@
+dataset/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.safetensors
+project/ocr detection/trocr-finetuned-textocr/

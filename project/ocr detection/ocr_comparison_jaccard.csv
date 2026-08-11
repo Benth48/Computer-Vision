@@ -1,0 +1,334 @@
+image_id,file_name,ground_truth_words,tesseract_text,easyocr_text,tesseract_jaccard,easyocr_jaccard
+a4ea732cd3d5948a,train/a4ea732cd3d5948a.jpg,10 100 12 15 170 20 30 300 40 400 45 50 60 65 gtor performance period sport watch,"Performance
+Sport Watch
+
+...period.
+
+",Performance Sport Watch period: @TOR,0.21052631578947367,0.2
+4bf43a7b2a898044,train/4bf43a7b2a898044.jpg,01902 111 12 1599 23 400 4700 598 599 7 781 a at beef binch care center com ea estate her insurance james knee life lyna lynch ma n nla north of real roast s saver seafood shore stbeef street the z,,"400] James MWH Roast Beef Ufeer REnl ESTATE INSURANC Seafood center 787279.1593 781,502 duNorth Shore nLar_ 7 ITc stbeef com nenaae Tu Laa Het",0.0,0.21428571428571427
+1b55b309b0f50d02,train/1b55b309b0f50d02.jpg,1996 caol distillery gle ila malt scotch whisky,"1996
+
+or
+LT scorce
+
+ME nan
+
+",CAOL ILA  DistilLerY Ole 996 acotch Whisk HALT,0.07692307692307693,0.23076923076923078
+00c359f294f7dcd9,train/00c359f294f7dcd9.jpg,atco g husky,,G-Atcd,0.0,0.25
+04b5a37f762b0f51,train/04b5a37f762b0f51.jpg,1 4312 97215 e friends muhomah n neighbors or our the,"us rp
+i
+
+2077 %. 6. Ameren Se
+Porriend, Ovegen SFI
+
+OUR NEIGHBORS,
+THE FRIENDS
+
+by Wide J Whaiee
+
+Muomah Fiens: Meeting
+LBRARY
+4312 % Sot &
+Portond, O8 97215
+
+re
+
+Crane Penucanaes « * Onegin
+",A aae Ba Oe 6 OUR NEIGHBORS. THE FRIENDS Ceta j ee Mone . Kandi Veaing Wt 0748& 60109is OX,0.16666666666666666,0.15384615384615385
+b3c4d860c380c674,train/b3c4d860c380c674.jpg,357 b c n n357nb northwest p,,NORTHWEST 00 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 N357NB8,0.0,0.1
+edecba688d135d36,train/edecba688d135d36.jpg,1921 a acts an and boy boyd by comedy ernest g in introduction knickerbocker lennox london new p press putnam robinson s sons the three whiteheaded with york,"THE
+WHITEHEADED BOY
+
+A COMEDY IN THREE ACTS
+
+BY
+LENNOX ROBINSON
+
+WITH AN INTRODUCTION BY
+ERNEST BOYD
+
+G. P. PUTNAM’S SONS
+NEW YORK AND LONDON
+",THE WHITEHEADED BOY COMEDY IN THREE ACTS BY LENNOX ROBINSON WITH AN INTRODUCTION BY ERNEST BOYD P. PUTNAM'S SONS NEW YORK AND LONDON Tbe knickerbocker press 1921,0.8928571428571429,0.896551724137931
+01ee1b7395e1d8c4,train/01ee1b7395e1d8c4.jpg,ale amber g js mi r wagner,"U 4
+W GEO” A.
+
+le
+AmBER AM
+
+",Wu_5 Gwv 6*€ AMBER ALE,0.07142857142857142,0.18181818181818182
+344193868ca2f738,train/344193868ca2f738.jpg,006 04 07 15 23 34 400 42 6 66600 903 99205 a all bottleville c campbell chrstphre damned depart eternal hades kline loop lord mater mobius nocewe nponyck of parti satan seven souls spofford spokane stix the unit washington west,,the lord Satan Eternal Master of All Damned Souls 42 Hades Mobius Loop Kline Bottleville Stix 66600 3 23. 04. 34 07 006 0 8 Chrstphr e eSeaa 4 Seven Spokane Washington 99205 TI 8 Tii,0.0,0.49019607843137253
+a183473b9b4bc8f6,train/a183473b9b4bc8f6.jpg,a athenium born cricket d dan des dl in lider mar marcelliono of olympu r ramar scott seidler selden the times use wainscott weasel,,; 2 USE 1 DES 2 1 1 1 1 DFN,0.0,0.07407407407407407
+4e40fcde84677d90,train/4e40fcde84677d90.jpg,0010623447 003 024 314 552 auto autototes delovi ka ov srb subotica,"SRB
+= y aume DHO! *AUTOTOTES” suBOTICA 024/552-314
+","SRB KA#803 OV AUTO   DELOVI 99 AUTOTOTES"" SUBOTICA 024/552-314",0.4,0.7142857142857143
+c126876b5ac73c91,train/c126876b5ac73c91.jpg,forty niners s,"SUaAly |
+
+",0 91,0.0,0.0
+57ad2d3ddcde298b,train/57ad2d3ddcde298b.jpg,08 1 10 22 330ml 433101394 434375541 80 conesa damm de dea fanta jamme ponter sent tel,,"Slroa ""ian8 5 cona Q"" FJ conesa (antel 4 ~ 4 conesa",0.0,0.04
+171e532e7edaf8f9,train/171e532e7edaf8f9.jpg,12 355 bill d dr dublin facts fl imperial kloster ml oz pe pep pepper pper sugar thanks,,Bill Kloster BaH Kl Imeerbl Sug Dublin Dr Pepper Eln Dr Pcppcr RA0 6m thonts 88 Thanty Thodss 5l 147 8 Dubld 8 0 (Ppes Ent Esmu,0.0,0.13157894736842105
+754dd4b30ec02ca5,train/754dd4b30ec02ca5.jpg,17 mainsall mickey s se,,HcKly'$ IMHH,0.0,0.0
+a0fa95532b52cf18,train/a0fa95532b52cf18.jpg,disney studios walt,,caliney TNlT [ #udise,0.0,0.0
+d3abbec0a3c582c1,train/d3abbec0a3c582c1.jpg,0 1 2 3 4 5 6 7 8 9 age del end enter f home ins lock microsoft num own pgdn pgup,,0 ( 8 6 9 3 Z 0 y Noc ~PqUp entet Home age Down PgDn Del End Ins,0.0,0.3793103448275862
+75cd66309f4183ae,train/75cd66309f4183ae.jpg,autorin biologin c christine cker umweltaktivistin und von weizs,"AAS
+
+*#-#
+
+eae
+
+e#@ ##
+
+#e@
+
+#7
+
+”
+
+-sasgsaeit Maas
+
+","christine Von WEIZSACKER Umwieltaktrisuin und Autorin Biologin,",0.0,0.45454545454545453
+6e39569903a669f5,train/6e39569903a669f5.jpg,24 android asus camera dec ma remote wear wednesday wellness zenwatch,,TiF1;6,0.0,0.0
+c6d465f45fe01f84,train/c6d465f45fe01f84.jpg,2011 2021 5 a ambition and are as ashfield asterplan been brought by closely council country court d degree delivery district economic employment first for funded growth have joint mansfield masterplan n ne of overlap plan plans related section skills supported the themes together two very zone,"A Plan for Growth
+
+nsfield
+
+~ Ashfield and Ma
+
+cS
+a
+ie
+5
+s
+%
+S
+2
+i
+i
+6
+c
+9
+5
+w
+a)
+=
+3
+iS
+
+2011-2021
+
+c
+
+‘supported and fu
+
+",ambition A Plan for Growth ? Ashfield Mansfield 2 Economic Masterplan Joint 2011-2021 { and funded by: Supported Ashfield zoi 8 ] 3 I 1 1 1 1 0 I 1 1 8 ] [ 1 and 1 I,0.16393442622950818,0.2962962962962963
+f872a1953fef84a3,train/f872a1953fef84a3.jpg,11 117 21 30 5 crash harem pistachios wonderful,,5) Hnit (L 21 CRash [PsuacHOS Fentant,0.0,0.23076923076923078
+4974a1000a27a984,train/4974a1000a27a984.jpg,00 15 98 99 greetings menu season,,"""99,98 Geetnen 5 D Seasor",0.0,0.18181818181818182
+00ca922eb4890a3b,train/00ca922eb4890a3b.jpg,ce cn com d dunu http www,,"Dksn Kounu com http I V;"" 0 R 2a ;",0.0,0.14285714285714285
+2a89a2256448b62e,train/2a89a2256448b62e.jpg,13 2005 75ml appellation changarnier contr domaine e l monthelie vol,"NE CHANGARNIER
+
+MONTHELIE
+
+",DOMAINE CHANGARNIER MONTHELIE APPELLATION E MONTHELIE CONTROLEE 2005,0.16666666666666666,0.5
+f795d4f48d364b95,train/f795d4f48d364b95.jpg,all ball mouth wide,,Ow Welt DeMCith,0.0,0.0
+e81c07266ea2699d,train/e81c07266ea2699d.jpg,00001461 01 1121 12 13 16 16119 1899 1983 2 2013 3 33 498 715 78 88 88713 bagdad d dis karl kob ks m may musee nach nagh orsay salzbergen stambul van von wan,,Stae 2 K 8 3 D Preh n 3 'Siurd Olay |,0.0,0.07142857142857142
+f67b40ccda2d8e79,train/f67b40ccda2d8e79.jpg,1105 1679 1970 altgold das deutschen eichbaum export fat feit frisch gebraul hope premium rzig september w,,Eichbaum PR E MIU M Fichbaum Bhort  I @Px MBERHO P TUS Lul,0.0,0.034482758620689655
+8b2354348560f150,train/8b2354348560f150.jpg,coasa main,">
+",anny,0.0,0.0
+dc0e9a22751975a7,train/dc0e9a22751975a7.jpg,1 10 11 12 2 3 4 5 6 7 8 9 wehrle,,Io I2 Wiues 2,0.0,0.0625
+df075cc4d3859d32,train/df075cc4d3859d32.jpg,0 00 000000 1 10240 12 15 17 18 18v 2 21 2150 27 3 30 4 44 46 5 6 8 81 9 c dop fix h hdop htc km lux sats vdop,,"18 4n ( 060  0.0 4 2150 ' twue O00 r Jn (vh) 6/6 46/44138 Iundcd Fiuse 24923. 0.00 I(18*c A18M) L142'-  1.36 50F4 ""819 1219179227 DOPIHDOPNDOP ""2.8/1.612.2 '10240 (Lur)",0.0,0.21818181818181817
+03d905bf4fef974b,train/03d905bf4fef974b.jpg,55,,56,0.0,0.0
+181596df2d9a23cd,train/181596df2d9a23cd.jpg,16 35 bear ce club froze i ice ig my off orlando palms polar roze tees,,FrOZE ICElor ral Dcal Wetpi_Actiicm e4 On OfF LLo My TLuD FoL433HER? Icai cLud enLacpa ueatuer ~Polannarcud mnoze 002E TCE club onLko Polar BeaR [,0.0,0.17142857142857143
+f8ce42369cb217ca,train/f8ce42369cb217ca.jpg,2015 82 ad ak at black com e fat i ianrob lad photography racer ree the tra triuk wmt worker,,IAD HE triuk com TRAN 82 @Oianrollphotoguraup 201 Ftcnti o,0.0,0.1111111111111111
+39ab62bf93a384df,train/39ab62bf93a384df.jpg,18 19 2 2012 21 cit citiz citize f fes festi festival film g guide ja jan jane octob octobe october surv surviv survival,,CIi CItI7 JA JAN GILM FILM Fl FI SuRY SuRVIV 6' OCTOB OCTOBET 19 SII Citiz]i FILM SiIZI SurVI JANE FILM OCTOBEP FeST i SURVWAL GIM 0 SURVIVAL feST OCTOBER 19-2/ 1 OCTOBER  1 1 3 3 3,0.0,0.2558139534883721
+01aa9b9a3520fc0c,train/01aa9b9a3520fc0c.jpg,199 5289 courts marietta po police,,5289 MARIEtta POLCE COURTS,0.0,0.42857142857142855
+2687bcd22dde6fa9,train/2687bcd22dde6fa9.jpg,129px 16 20v5 21px 9 aquos bottom lc left mode or right s sharp stretch top view wide,"View Mode: S. Stretch 16:9 or ""Wide 16:9”
+SHARP Aquos LC-20V5
+
+","3 Top : 21pX Vi ew Mode: S Stretch 16:9 or Wide  16:9"" SHARP Aquos LC-20V5 Left: Ri ght: 29px 129px Bottom : 21pX KLUos 2",0.6666666666666666,0.6153846153846154
+19c0685503268f0c,train/19c0685503268f0c.jpg,fwc g410,,GHOFIC,0.0,0.0
+3b686fabd9152b76,train/3b686fabd9152b76.jpg,cerveja original pilsen,,Cerveja RIGINAI PILSEN,0.0,0.5
+635392a827aba324,train/635392a827aba324.jpg,0 00 05 17 2007 29 43 8 c cps eon rds tp,"29. 05. ater
+",1743 Dk EBor 29 05 0 2007 2 S|,0.14285714285714285,0.2222222222222222
+2edd89774519c784,train/2edd89774519c784.jpg,109 5 50 ady bank bus city co derriford e34 get hospital key lloyds pay plymouth plymouthbus smarter taxi the thekey to uk unlock volvo wa12 wane way,,LLOYDS BAN unkdPlmouuh eUmaubhbioukueey banfttkeedu5 Getthe 109 sartet Wo topay dyj cty [2 cotictnJM Fco naomsi,0.0,0.047619047619047616
+39bd3d23a8b6a94d,train/39bd3d23a8b6a94d.jpg,1 300 4k and bravia display entertainment fifa network present reality sony triluminos tv wedge x,"FIFATV
+
+",FIFA elara present FIFA TV Wedge BRRAVIA ; Entcrjctnn ` Nctv;o  triiiminns e SONY AK SYoJal,0.0,0.2
+82a2be82feef8d50,train/82a2be82feef8d50.jpg,1 9a ale boulevard brewing city company double fluid india it kansas ltd miss ounces pale pint proof relax s series smoke twister wide,,Dd Suekaa 3es #d PAL E KLE Tuitter {hogk VEE 9A FLUTD OUNCES DOUBLE; WIDE TG HARSAS co4ealK,0.0,0.10526315789473684
+8fffa9f900e37e77,train/8fffa9f900e37e77.jpg,a blackwood orca,,A 8760 Rickvood,0.0,0.2
+dbfa35c8fe3d506f,train/dbfa35c8fe3d506f.jpg,a bon boye disguised erik for forkladd god gud gullberg hjalmar jan karin konsertstycke lars larsson ludvig norman och orkester piano sandstrom solen text till,"AaNy)
+
+ay
+
+Foérkladd gud
+Lars-Evik Larsson
+text Hjalmar Gullberg
+Konsertstycke
+for piano
+och orkester
+Ludvig Norman
+
+Bon till solen
+
+Jan Sandstrom
+
+FORKLADD GUD
+
+A God Disguised text Karin Boye
+
+",Forkladd Lars-Erik Larsson text Hialmar Gullberg Konsertstycke for och orkester Ludvig Norman FORKLADD GUD Bon till solen Jan Sandstrim A God Disguised tet Karin Boye gud piano,0.8,0.8214285714285714
+3dccd6bac3c95422,train/3dccd6bac3c95422.jpg,100 6 blue c hospital ices lewes med respect south sq victor wood years,,BLUE Iso5i LEIp VIqof KSIAL 3 I0 @WJCD WwicbLd SoUtH Respect,0.0,0.13636363636363635
+ff01ce3a1d2a9e24,train/ff01ce3a1d2a9e24.jpg,1 402 a above by care centennial club die george gra grand great health hitc in inc landscape management mo most name orce pepsi s stadium summit taste trusted,,PEPSI STaDIUF CLUD ORCE 1einatn HITCr CENTCNNAL BY QEC,0.0,0.08571428571428572
+bddc0a27a3469b8a,train/bddc0a27a3469b8a.jpg,10 11 2009 5 alc angevine by island madeleine puget siegerrebe sound vol whidbey white wine winery,,Whidley islanl WIN thidley islnl Whidley . Madeleine Angevine WIN W I N Ry PUGET Sound 200 9 Island White ALC M1 Siegerrebe Puget Sound White Wine Puget SOUNd 200 9 ALcMXBYvoi isl,0.0,0.2903225806451613
+768eef86cfc99d4e,train/768eef86cfc99d4e.jpg,7 80 alc ale beer better bi bitter brewed brook craft for forte headstock ibu india ml nickel ny pale re strong thoughts your,,YyFBR WrThpushi MICKEL BROOK HunidsiodKe STROHG BEER [ BIBRE FORTE UBU: 80 PALE ALE INDIA L7saki,0.0,0.21875
+1b4b5ff55491907d,train/1b4b5ff55491907d.jpg,by cc mcandrew patrick stop,,STOP BY Patrick McAndrew,0.0,0.8
+9d3f8105a5101449,train/9d3f8105a5101449.jpg,1 11 13 15 2 3 5 adt cn epic erio fireworks g jimmy ltd n name pia rxs s x,,"JIhhY""S FIREHORKS LiD EPIC 0EP MH",0.0,0.07692307692307693
+0029951a71460d1c,train/0029951a71460d1c.jpg,1853 1900 1901 gogh gpgh ici odore repose th van vincent,,ICI REPOS) ICI   REP OSE VA OGH ODORE VAN COCH 186*3 VINCENT THEC,0.0,0.2
+b9adb5083dd93638,train/b9adb5083dd93638.jpg,all ecuador ed f is life ll love need road show travel www you,,eduxr b7 ALkwv ES kanpr 85t ROAD SHOW Cctcrn,0.0,0.09523809523809523
+a16c4e7d625c0e8e,train/a16c4e7d625c0e8e.jpg,2002 arles california char charles es merlot sh sha shaw,,E CHARI ARLES SHAW |(HARLES SHAI (CHARLES SHAI CHARLES SHw CHARLES SHAW  HARLES SHAT Merlot Murlor Merlot Merlot Merlot Merlot,0.0,0.23529411764705882
+e397feb8b98ed1a9,train/e397feb8b98ed1a9.jpg,active baca exit format guide info input list menu off on power pwr r rec tv,,ON Fmr Fopuat 0f! REC SELECT 1 Vau LIST (AcTIve EXIT 1 8,0.0,0.21739130434782608
+69ca2b74d3ead2e9,train/69ca2b74d3ead2e9.jpg,57 6581382 amazon and at bruce channels com dish fios instant netflix network nothin on springsteen t thesaleswhisperer tv u verse video www,"= NOTHIN’
+ON)
+
+att RSG amazon,
+WWW. THESALESWHISPERER.COM
+
+",dish FTW 0 R 57 CHANNELS (AND NOTHIN' ON) FIOS TV BRUCE SPRINGSTEEN atet |etflix amaz n Uverse instant video WWW THESALESWHISPERER COM,0.24,0.4838709677419355
+a41cfe8b94e60e56,train/a41cfe8b94e60e56.jpg,00406 15 1958 2 2000 american center el image langley model nasa north research x,"=! \
+ae SS) SS
+
+@ North American X-15 model
+NASA Langley Research Center 2/15/1958 Image # EL-2000-00406
+",North American X-15 model NASA Langley Research Center 2/15/1958 Image # EL-2000-00406,0.8823529411764706,1.0
+0cd7e3f2739a9329,train/0cd7e3f2739a9329.jpg,2 33066 47447 9 alien and bloo bt bullet bungle by california chair chin companion d31513 disco dts ectric eftones film for from gurus hand hoodoo inspired l lad lizott lost mark monster mr mush music my night of pic saturday skunkhour slipknot soul soundgarden strapping superunknown the valentine volante wrist young,"SaTT3 OOOH}
+
+soulfosigompagjge markiizott.
+
+< SOUNDGARDEN SUPERQMKuMOMH
+
+D31513 MR. BUNGLE & DISCO VOLANTI L
+
+STRAPPING YOUNG LAD ALIEN
+",9 1 3 1 0 8 2 1 1 8 3 2 1 1 2 M 5  d 1 0 3 2 0 3 2 I 3 9 1 L { L 5 3  1 7 9 3 1 3 R 8 2,0.1724137931034483,0.04838709677419355
+f23e925bb9700895,train/f23e925bb9700895.jpg,35c 372 an avon d demaris ico long night original ovid t the,">
+
+An Avon Original (7-372)
+
+—
+",THE [@NG 354 Mich Ovid Demaris An Avon Original (T372),0.2857142857142857,0.35294117647058826
+08199ee44209b064,train/08199ee44209b064.jpg,a b g h i j l t,,,0.0,0.0
+b4cf9e8036065c37,train/b4cf9e8036065c37.jpg,00 00am 01833690606 10 11 12 128np 2013 3 5 a admission and april artistic barnard bowes castro daily estrance expert facebook find fiona free give lecture lines literary museum on open org poem poetry possession professor robertson rokeby romanticism rum s scott surrounding the thebowesmuseum traditions uk us walterscott will world www,"0n Scott and Romanticism, will give a
+Jecture onthe poem and the literary
+
+01833690606 B
+
+wwe theboweimestum org.uk
+
+BW Ei cx
+
+","TT KOWES ROKEBY S LINES: WATTER SCOTT polxcrry And POSSESSION 3 April 2013,14 OOam Rrolessor Fion : Dobcrtsorn norld exprt on Scott and Romticism WHl 9wc $ bxclurc onthe poem arid Ua Ilterary aind artistic traditions Mrtoundiny Zun Rocunt Onjniug-*m Frer 01833690606 meumoreua Fecedook",0.1935483870967742,0.1728395061728395
+7e6f10871dd4ee3d,train/7e6f10871dd4ee3d.jpg,all april are at available board club court enjoy for hardcourts hire house inc lawn mildura october of open rass season sunbeam tennis the to volunteers welcome year,"i
+is
+
+4
+
+",(Sunbeam WELCOME MILDURA LAWN TENNIS CLUB IXC oeNiaT RASs COUKT SEASONOCTOBER TOAPRIL: HLARDCOURTSARE OPENALLYEIK W MniTRIat atat C,0.0,0.1794871794871795
+58f38a13d56c2f31,train/58f38a13d56c2f31.jpg,0 5 6 7 8 9 b g h i kana l m n o p t u v y,,Kana,0.0,0.05
+220ce00f453fa42d,train/220ce00f453fa42d.jpg,gaisford,,Splen8aj7,0.0,0.0
+002790511b9920a5,train/002790511b9920a5.jpg,1952 aleg arquivo blico carros de do estado grandes hora ltima o p paulo ricos s sociedades,"Ultima Hora - Arquivo Publico do Estado de Sao Paulo
+
+Carros Alegoricos - Grandes Sociedades - 1952
+",Ultima Hora Arquivo Publico do Estado de Sao Paulo cttos Aiegoricos Grandes Sociedades 1952,0.47619047619047616,0.4090909090909091
+dd16729f53bb8114,train/dd16729f53bb8114.jpg,0 1 2 3 4 5 6 7 8 9 a acer apps b c d documents e f g h i j k l m n o p photos q r s t u v video w x y z,,ae,0.0,0.0
+e5f246059e8f7c11,train/e5f246059e8f7c11.jpg,fernseh gmbh,,FERNSEH GMBH,0.0,1.0
+0054d8bdd83c2537,train/0054d8bdd83c2537.jpg,0 ay bills charles cinema double human is more motto night our prince princecharlescinem than the www,,"US PRINEE ciNema (do""? - MORE HUMAN THAN HUMAN OUR MOITO CHAALES",0.0,0.22727272727272727
+118d49caf400e662,train/118d49caf400e662.jpg,america cents clark five lewis of states united,,2 CLKRK S1 _ 0 :,0.0,0.0
+31db37d7f7e4e6c7,train/31db37d7f7e4e6c7.jpg,500 alcohol fine free maximum zone,,ALCOHOL FREE ZONE MAXIMUM FINE E500,0.0,0.7142857142857143
+b6071198caf02442,train/b6071198caf02442.jpg,angels blue chamberlain lt ryan,,FCud chleng Lt Rvan Chamberlain Stueedngels,0.0,0.2222222222222222
+f88d868418b31e87,train/f88d868418b31e87.jpg,140 144 165 a book c carried d don drew garden hits in is kaa kay kef like minerva nancy of pocket stol t the,,Abeek fs Iikke a caniked @n the ~lz E/6 FI LF garden pocket,0.0,0.11428571428571428
+1ba011d32fa78131,train/1ba011d32fa78131.jpg,2013 3 am amerikanischen be besuch de denk der dezember e es fiia general generalkousuls guladay gyansider gymnasium iconsul ist lazlicha lein les lier m mocller mr nchen preu rsel sein suchin united unter untergriesbach via william,,"Pzce 2082 < Uz,- 1113 e Iodavicrbach 20/5 241 amcrlaninlek 7 ; 2/7777//74A 28/r7/ , 2722- 3* 7/77/ 0 9ppn 3 Drcm/ 77",0.0,0.03508771929824561
+9c4ea5886ddf131d,train/9c4ea5886ddf131d.jpg,1 5abian c ha rth yam,,YAM 1,0.0,0.3333333333333333
+007a4e97abc192b9,train/007a4e97abc192b9.jpg,cool fresh m mars rs snacks snickers twix,"ifs NAT
+
+Gril!
+",A 7G (dt  Gp Zrest Snachs ( 74 TSNLhLAL TGEJ,0.0,0.0
+03a91afb212d9a3b,train/03a91afb212d9a3b.jpg,1 3 4 79 bs cheese doritos nacho oats,,Bakeu Doritos cheese NacHO,0.0,0.3
+b6430b5d71ac594b,train/b6430b5d71ac594b.jpg,4 ak andrewkimmell com iphone on satellite shot the,"Shot on the
+iPhone 4
+
+",Shot on the * iPhone 4 Icom SAele,0.5555555555555556,0.45454545454545453
+025d205e2daeb2d8,train/025d205e2daeb2d8.jpg,122 authorit bahru bridge c d dr new rd sbs sbs506s th tiong transit weal,,Tlom: SVHAURD NEW BPHGE RD-GVEM THDR 122 Hinj (ransit OBoHahsif  68550660 SBS,0.0,0.16666666666666666
+17b881993b128853,train/17b881993b128853.jpg,1 10 12 14 16 18 2 20 22 3 4 6 8 certified chronometer gmt made mast officially olex oyster p r ro role rolex superlative swiss,"26-03 2015
+","ROLE  OysteR , ERPE @ GMT MaST; chponotcIER SuPERLATNVE 'Officially CeRtified 0 Zl 26 03 2015 Q Dl Ol",0.0,0.15384615384615385
+c981620d3effbfff,train/c981620d3effbfff.jpg,display g l led lg professional system,,LG,0.0,0.14285714285714285
+e9e74a8350eee650,train/e9e74a8350eee650.jpg,10 100 10euro 1997 20 200 2000 5 6 7 8 8863947 9 9000 ag al all america and banco bank banking cem ch corporation de dollars escudos esos gh gm177215 h hong hongkong kong m manufac n ng of ong p03324183499 passport portugal shanghai sland states the twenty united,,Ni 4 0z Wue 1 ] 06 8 4J soanns] Wa5 QOI 1 05J eso; W 0 %FYua OH ArU #0 AINAML 9ZLLIN) IvonLdod 0 J0+O2NvA 1 0 1 1 8 ANWH 9,0.0,0.0273972602739726
+3f3370cdcba75bbb,train/3f3370cdcba75bbb.jpg,1 2 60 75 a b c d,,060 6fL75,0.0,0.0
+0716bb43509ee885,train/0716bb43509ee885.jpg,11 2006 9,"{| 98 2ooe
+
+",Ul - Zoc,0.0,0.0
+2a9e195e53ae0127,train/2a9e195e53ae0127.jpg,1 22 9 e ex l x,,22,0.0,0.14285714285714285
+6b8add95fa9acc23,train/6b8add95fa9acc23.jpg,1 10 11 12 2 3 4 5 6 7 8 9 informa information mta n,,9 3 9 4 5 Ns Jnformation nlol,0.0,0.21052631578947367
+50cde41a46c6e771,train/50cde41a46c6e771.jpg,2 57 6 adidas ahtj cnon eli elix fure r s tola,,3 2 IOLA AhuJ ELi) El,0.0,0.125
+af64880695b72bd5,train/af64880695b72bd5.jpg,1500 20 5 a alive are choose d ebay ever factor food ing it land locker new omp only pef pepsi ropostale scream see shell smusic spepsi stiokfly swatc swatch tapingof tch the there thu8pmfox toshiba turns tv up wed where x york you,,"Ah e Jafnna 'HP Suat  suatcht suatcht ld;| Toshib  pepsi 34 Wedi THUB FOX5 Abopostae Mias Teneshac 0 SFICE !Z""",0.0,0.016129032258064516
+e9daf914d4ba3c80,train/e9daf914d4ba3c80.jpg,16floz 19 1pt 2 473ml 79 a an cacola edition el flavor for lebron lemon limesoda limited mix n naturalcherryand naturalflavors s seflavored sprite t thank with you,"THANK YOD
+
+",botE A S 2503279] LDtdmoNcLNont ThANK YOU BOLUMESODA VoCeRYANd Euioredwh anureleLMors LeBROHs MIX 16FLOZ (1 PT)473mL Sprite,0.034482758620689655,0.21052631578947367
+2ba780a518c0f915,train/2ba780a518c0f915.jpg,ation cooley ogio,,codley,0.0,0.0
+ef8b953494875da3,train/ef8b953494875da3.jpg,fishermen golden grotto llis rc s west,,FISHERMENS GROTIO,0.0,0.0
+23f7f64619b325d9,train/23f7f64619b325d9.jpg,13 2006 75cl appellation changarnier contr domaine e l meursault vol,"| DOMAINI \NGARNIER
+
+MEL AULD
+
+APPELL
+
+",DOMAINE CHANGARNIER MEURSAULT APPELLATION MESURSAULT CONTROUEE 20486,0.0,0.2857142857142857
+b502d81c5a3203f5,train/b502d81c5a3203f5.jpg,air co force states united usaf,,3,0.0,0.0
+0db061358de649ff,train/0db061358de649ff.jpg,2nd a and basics beatmatch big choose create crossfa crossfade d djing dummies e easier edition everything ex existing for from gadgets get grips he ig improve joh john latest lear learn like makin making or own p personal pro scratch steventon style tec techniques technology the to tr trip with your,,"46 DUMMIES FOR 00 Learn to: 0 grlps with the ' to Yout techniques BIC TRIP your e Choose Irom the and (technology gadgets We BIG IRIP choost andte Create your own personal Dllng style Create Crossfade, scratch and beatmatdh BIG IRL 1 Sressf like & pro BIG IRL ap U VGTRL John Steventon D Making ) Everything  Eoxietl"" Makli DJing Gett0 = 1 Leai basice Impiovt existing Gett latest C {Dling",0.0,0.3875
+72cc0c7acc552b26,train/72cc0c7acc552b26.jpg,10 11211 11563 2013 23 486 8th about accepting all and any are art ask avenue be boards brooklyn by call card deadline fire for fun has have if lynbrook m metropolitan november ny open p posters q questions received ride sleep sovey stable stickers stuck submit submitting the to uno up we when where you,"All Stuck Up
+
+Open Call For Art
+
+. Brooklyn Stable
+Where: A86 Metropolitan Avenue
+
+Brooklyn, NY, 1120
+When: November 8th 2013, @ 10 pm
+
+Submit Art to: gs Stuck Up
+
+ive Place
+
+Lynbrook, NY,11563
+
+Deadline: Art HAS to be received by November 1
+
+If you have any questions about submitting, ask!
+
+ERAS TABLE
+","All Stuck Call For Art Where: Brooklyn Stable 486 Metropolitan Avenue Brooklyn; NY , 11211  Fun Torcire When: November 8th 2013, 10 pm Submit Art to: All Stuck 23 Olive Place Lynbrook, NY,11563 Deadline: Art HAS to b received by November We are accepting Stickers card boards; and F you any questions about submitting: askl KROOKLN STABLE ' ' Up Open Up posters bave",0.5384615384615384,0.6615384615384615
+ab03636b672832da,train/ab03636b672832da.jpg,000 15 32 500 a amazon an and app apps are ator b business c category counting d downloaded ebay ention every f far final from games ght h hanc have in incredible iphone iv k million more n nt on oracle p prosp s smule so store tap tetris than the there to u urbanspoon users yelp z,"500 million apps downloaded.
+
+~ I
+
+And counting.
+
+There are more than 15,000 apps on the App Store, and so far iPhone users have
+downloaded an incredible 500 million, in every category from games to business.
+","500 million apps downloaded: And counting: Wtn amazon smulo Orrcle urbanspoon VETR entan 32 Tor chcir uctn There are more than 15,000 apps on the App Store; and so far iPhone users have prOS yelp downloaded an incredible 500 million; in every category from games to business: Hac tinal",0.5,0.4857142857142857
+760e3009dc3e4d5e,train/760e3009dc3e4d5e.jpg,0 02 05 10 100 12a 2 265148 3 305405 3n beauty brilliance brown cabello care casta ch color coloration coverage cr crema creme dark de developer e effecti el en fade fonc formula fortifie gentle gray hair hot hydr intensiv ion lateur lift me menes o oscuro oz para permanent permanente permanete professional r repai resistant sally salon soluti stabilized tain te tinte tm treatn v vol volume volumes,"Effect
+Treatr
+
+","COLOR BRILLTANCE ion ion soepai Effecti' KATR Treatr 10 i00%6 Intensu GRAY GEntLe Lift Fortifie DARK E MOr; VOLUME Chataim fonce COL CREME MELaieUR , DE I0 En &7 (alen Fdfessiomal CREME PERMANENT CoLor FADE RESISTANT COVERAGE 305405 AROWN castaro CREME Oscuso 3N-3.0 M[o FoRmula Miluve ORATON PERMANENTE DEVELoPER CREME CREME Haeaaen Volumes te CaEMA E PeRMANENTE Nolta CREMA PARA CABELLO 2.85.02  SaLL( 265148",0.0,0.35051546391752575
+de47e668fa1032e8,train/de47e668fa1032e8.jpg,1 10 11 12 2 3 4 5 6 7 8 9 quartz segnale,,12 IO SEGNALE 2 Mapiz 5 4 7 6,0.0,0.4375
+70293ec21ca3d2de,train/70293ec21ca3d2de.jpg,abogada causas corazon de del dificiles en festividad honor irogad las nosotros ntra por sagrado se solem sra virgen,"RA. SAA. DEL SAGRADO CORAZON
+
+NTI
+LAS CAUSAS DIFICILES:INOGAD POR NOSOTROS!
+
+","NTRA; DEL sagrado CORAZON ABOGADH DE LAS (HUSA5 DIfICILES InOghD POR NOSOTROSL ESTIVIDAD EN HONOR DE S6co sra; VIRGEN ""SOLEM",0.34782608695652173,0.52
+0046c3d8bf9d64fd,train/0046c3d8bf9d64fd.jpg,1 2 25 8 sonnar sony t vario zeiss,,"SONY ZEISS 7* ZEIIT 3 8 1 0 1,8-2 ,",0.0,0.38461538461538464
+ffbf8a8f52cf8d40,train/ffbf8a8f52cf8d40.jpg,373 40 a ace book cory else f first from heed howard l lankor of or outer publication space sword the this voice,"va
+
+}ook Publication
+
+",@ce' F373 @hc Sworo 406 gf Jankor Howard L. Heed this voice from Outer or else ! 8 1 1 Cory Space -~,0.04,0.34375
+040f95aa4701b2ef,train/040f95aa4701b2ef.jpg,0 00001 00010 00112 03 110101 130000 172200 21 210110 240000 29 422100 50 50000 aria ary center co d happen make mlife more sta stap staples toyota,,Center MoreHAPPEN Vke ARIA Mlife ARIA Mle Drote ~STAPLES MAKE RES,0.0,0.15151515151515152
